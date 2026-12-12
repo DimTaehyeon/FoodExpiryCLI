@@ -52,5 +52,3 @@ Ninja나 Makefiles를 사용하는 경우 실행 파일은 `build` 폴더 바로
 | `ExpiryChecker`, `StatisticsManager` | 기한 판정과 출고 기준 통계 |
 | `JsonStorage`, `JsonValue` | 저장·복원, JSON 형식과 이력 연속성 검증 |
 | `Application`, `main.cpp` | 번호형 메뉴, 입력 검증, 표와 그래프 출력 |
-
-설계서의 8개 업무 클래스를 `include/`와 `src/`에 나누었습니다. JSON은 표준 라이브러리 기반 코드로 처리해 외부 의존성 없이 빌드할 수 있습니다.
